@@ -817,20 +817,25 @@ PRICING ↓
 
 .ThreePlans__Header {
   text-align: center;
-    font-size: 2.25rem;
-    font-weight: 900;
+    font-size: 48px;
+    font-weight: 800;
 }
 
 .ProductLandingPage {
   text-align: center;
-    font-size: 2.25rem;
+    font-size: 18px;
     font-weight: 600;
     letter-spacing: 0.025em;
+    margin-bottom: 1rem;
 }
 
 .ThreePlans__description {
-  width: 100%;
+    width: 100%;
     text-align: center;
+    font-size: 16px;
+    color: #718096;
+    font-weight: 500;
+    margin-top: 1rem;
 }
 
 /* 
@@ -928,8 +933,10 @@ MOBILE RESPONSIVENESS ↓
   .value__title {
     font-size: 36px;
 }
-.ThreePlans__description {
-  font-size: 16px;
+@media (max-width: 1024px) {
+  .ThreePlans__description {
+    font-size: 16px;
+  }
 }
 
 @media (max-width: 768px) {
