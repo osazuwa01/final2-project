@@ -793,6 +793,45 @@ PRICING ↓
   flex-direction: column;
   align-items: center;
 }
+ 
+.container {
+  position: relative;
+}
+
+.row {
+  margin-left: auto;
+  margin-right: auto;
+  max-width: 1280px;
+  padding-top: 5rem;
+  padding-bottom: 5rem;
+}
+
+.ThreePlans__HeaderContainer {
+    margin-top: 2.5rem;
+    display: flex;
+    width: 100%;
+    flex-direction: column;
+    -webkit-box-align: center;
+    align-items: center;
+}
+
+.ThreePlans__Header {
+  text-align: center;
+    font-size: 2.25rem;
+    font-weight: 900;
+}
+
+.ProductLandingPage {
+  text-align: center;
+    font-size: 2.25rem;
+    font-weight: 600;
+    letter-spacing: 0.025em;
+}
+
+.ThreePlans__description {
+  width: 100%;
+    text-align: center;
+}
 
 /* 
 
@@ -850,6 +889,7 @@ MOBILE RESPONSIVENESS ↓
   .btn__menu {
     display: block;
   }
+}
   .nav__links {
     display: none;
   }
@@ -888,12 +928,15 @@ MOBILE RESPONSIVENESS ↓
   .value__title {
     font-size: 36px;
 }
+.ThreePlans__description {
+  font-size: 16px;
 }
 
 @media (max-width: 768px) {
   #quality .row,
   #values .row {
     flex-direction: column-reverse;
+  }
   }
   #steps .row,
   #testimonials .row {
@@ -902,7 +945,11 @@ MOBILE RESPONSIVENESS ↓
   }
   #pricing .row {
     margin-top: 40px;
-  }
+    .container {
+      flex-direction: row;
+      padding-top: 6rem;
+      padding-bottom: 6rem;
+    }
   .features {
     justify-content: center;
   }
@@ -959,5 +1006,8 @@ MOBILE RESPONSIVENESS ↓
   #steps .step__para {
     text-align: center;
     font-size: 16px;
+  }
+  .ProductLandingPage {
+    font-size: 48px;
   }
 }
