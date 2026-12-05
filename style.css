@@ -839,16 +839,23 @@ PRICING ↓
 }
 
 .ThreePlans__container {
-  position: relative;
-    display: flex;
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  gap: 32px;
+  width: 100%;
+  flex-wrap: nowrap;
 }
 
 .ThreePlans__PlanP {
+  flex: 0 0 292px;
   position: relative;
   margin-top: 4rem;
   display: flex;
-  width: 100%;
-  max-width: 24rem;
+  width: 292px;
+  min-height: 570px;
+  max-width: 292px;
   flex-direction: column;
   border-radius: 0.5rem;
   --tw-bg-opacity: 1;
@@ -857,11 +864,27 @@ PRICING ↓
   padding-right: 2rem;
   padding-top: 0.5rem;
   text-align: center;
+  box-sizing: border-box;
   --tw-text-opacity: 1;
   color: rgb(26 32 44 / var(--tw-text-opacity));
   --tw-shadow: 0 1px 3px 0 rgba(0, 0, 0, 0.1), 0 1px 2px 0 rgba(0, 0, 0, 0.06);
   --tw-shadow-colored: 0 1px 3px 0 var(--tw-shadow-color), 0 1px 2px 0 var(--tw-shadow-color);
   box-shadow: var(--tw-ring-offset-shadow, 0 0 #0000), var(--tw-ring-shadow, 0 0 #0000), var(--tw-shadow);
+}
+
+.ThreePlans__PlanP::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 6px;
+  background: linear-gradient(
+      90deg,
+      #38b2ac,
+      #81e6d9
+  );
+  border-radius: 8px 8px 0 0;
 }
 
 /* 
@@ -920,14 +943,6 @@ MOBILE RESPONSIVENESS ↓
   .btn__menu {
     display: block;
   }
-  .ThreePlans__container {
-      flex-direction: row;
-      -webkit-box-align: stretch;
-      align-items: stretch;
-    }
-    .ThreePlans__PlanP {
-      margin-right: 2rem;
-    }
 }
   .nav__links {
     display: none;
@@ -972,34 +987,43 @@ MOBILE RESPONSIVENESS ↓
     font-size: 16px;
   }
 }
-
-@media (max-width: 768px) {
-  #quality .row,
-  #values .row {
-    flex-direction: column-reverse;
-  }
-  }
-  #steps .row,
-  #testimonials .row {
-    flex-direction: column;
-    align-items: center;
-  }
-  #pricing .row {
-    margin-top: 40px;
-    .container {
-      flex-direction: row;
-      padding-top: 6rem;
-      padding-bottom: 6rem;
+  
+  @media (max-width: 768px) {
+    #quality .row,
+    #values .row {
+      flex-direction: column-reverse;
     }
-  .features {
-    justify-content: center;
+  
+    #steps .row,
+    #testimonials .row {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    #pricing .row {
+      margin-top: 40px;
+    }
+  
+    .features {
+      justify-content: center;
+    }
+  
+    .feature {
+      width: auto;
+      max-width: 384px;
+    }
+  
+    .ThreePlans__container {
+      flex-direction: column;
+      align-items: center;
+    }
+  
+    .ThreePlans__PlanP {
+      width: 100%;
+      max-width: 420px;
+    }
   }
-  .feature {
-    width: auto;
-    max-width: 384px;
-  }
-}
-
+  
 @media (max-width: 640px) {
   .container {
     padding: 80px 0;
@@ -1090,7 +1114,22 @@ MOBILE RESPONSIVENESS ↓
     flex-direction: column;
     align-items: center;
     gap: 20px;
-    padding: 32px 24px;
+    padding: 32px 12px;
+    flex: 1;
+}
+
+
+.ThreePlans__PlanFeatures .feature {
+  font-size: 16px;
+  line-height: 1.5;
+  white-space: nowrap;
+}
+
+
+#pricing .ThreePlans__PlanFeatures .mainfeatures {
+  font-size: 18px;
+  font-weight: 700;
+  color: #1a202c;
 }
 
 /* BUY NOW BUTTON */
@@ -1112,4 +1151,10 @@ MOBILE RESPONSIVENESS ↓
     font-size: 14px;
     font-weight: 700;
     cursor: pointer;
+}
+
+.ThreePlans__StyledPlan {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
 }
