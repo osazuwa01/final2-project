@@ -941,6 +941,67 @@ TESTIMONIALS ↓
   gap: 100px;
 }
 
+.testimonials__stars {
+  color: #f6ad55;
+  font-size: 20px;
+  letter-spacing: 2px;
+  margin-bottom: 16px;
+}
+
+.testimonials__review--title {
+  font-size: 24px;
+  font-weight: 700;
+  margin-bottom: 16px;
+}
+
+.testimonials__review--para {
+  font-size: 16px;
+  line-height: 1.6;
+  color: #718096;
+}
+
+.testimonials__review--para {
+  font-size: 18px;
+  line-height: 1.8;
+  font-weight: 500;
+  color: #4a5568;
+  margin-top: 16px;
+}
+
+.testimonials__customer--img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.testimonials__customer--info h4 {
+  font-size: 20px;
+  font-weight: 700;
+  color: #243e63;
+  margin-bottom: 4px;
+}
+
+.testimonials__customer--info p {
+  font-size: 18px;
+  color: #718096;
+  margin: 0;
+}
+
+.testimonials__bottom {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-top: 48px;
+}
+
+.testimonials__customer {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+
 #testimonials .testimonials__img--wrapper {
   flex: 1;
 }
@@ -980,15 +1041,55 @@ TESTIMONIALS ↓
   margin-bottom: 48px;
 }
 
-/* 
+.testimonials__buttons {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
 
-START / CALL TO ACTION ↓
+.testimonials__buttons button {
+  width: 60px;
+  height: 60px;
+  border: none;
+  border-radius: 50%;
+  background-color: #edf2f7;
+  color: #5800ff;
+  font-size: 24px;
+  cursor: pointer;
+}
+
+/*
+
+FAQ SECTION
 
 */
+
+#faqs {
+  padding: 96px 0;
+}
+
+#faqs .container {
+  max-width: 1024px;
+  margin: 0 auto;
+}
+
+#faqs .row {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
 
 #start .row {
   position: relative;
   overflow: hidden;
+}
+
+.faq__description {
+  width: 100%;
+  max-width: 720px;
+  text-align: center;
+  margin: 0 auto 80px;
 }
 
 /* 
@@ -1110,6 +1211,40 @@ MOBILE RESPONSIVENESS ↓
     flex-direction: column;
     align-items: center;
   }
+  /* TESTIMONIALS IMAGE */
+#testimonials .testimonials__img--wrapper {
+  width: 100%;
+  max-width: 420px;
+  margin: 0 auto 40px;
+}
+
+#testimonials .testimonials__img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+#testimonials .testimonials__bottom {
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+#testimonials .testimonials__customer {
+  gap: 16px;
+}
+
+#testimonials .testimonials__buttons {
+  margin-left: auto;
+}
+#testimonials .testimonials__bottom {
+  flex-wrap: wrap;
+  gap: 20px;
+}
+
+#testimonials .testimonials__buttons {
+  width: 100%;
+  justify-content: flex-end;
+  margin-left: 0;
+}
 
   #pricing .row {
     margin-top: 40px;
