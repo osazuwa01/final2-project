@@ -267,19 +267,31 @@ HEADER / ABOUT US ↓
 
 */
 
+
 header .row {
   display: flex;
   align-items: center;
   justify-content: space-between;
+  gap: 40px;
+}
+
+header .row > div:first-child {
+  width: 48%;
+  flex: 0 0 48%;
 }
 
 .header__title {
-  width: 40%;
+  width: 100%;
+  font-size: 60px;
+  font-weight: 700;
+  line-height: 1.2;
 }
 
 .header__img--wrapper {
-  width: calc(100%-40%);
+  width: 52%;
+  flex: 0 0 52%;
 }
+
 
 .header__para {
   width: 80%;
@@ -1550,9 +1562,14 @@ MOBILE RESPONSIVENESS ↓
     padding-bottom: 0;
 }
 .nav__row {
-  padding-top: 0;
-  padding-bottom: 0;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  width: 100%;
+  max-width: 1590px;
+  margin: 0 auto;
 }
+
 .row {
   padding-top: 0;
   padding-bottom: 0;
