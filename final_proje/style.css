@@ -1987,6 +1987,7 @@ Navbar spacing adjustment
 
 
 */
+
 .nav__links .login {
   margin-left: 92px !important;
 }
@@ -2001,7 +2002,6 @@ Navbar spacing adjustment
     padding-bottom: 0;
   }
 }
-
 
 /* TESTIMONIALS - MOBILE CENTER ALIGNMENT */
 @media (max-width: 768px) {
