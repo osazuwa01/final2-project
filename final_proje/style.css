@@ -767,11 +767,13 @@ VALUES ↓
 }
 
 .values__list {
-  margin-left: 0px;
-  margin-right: 0px;
+  margin: 32px auto;
   display: flex;
-  max-width: none;
+  max-width: 700px;
   flex-direction: row;
+  justify-content: center;
+  align-items: flex-start;
+  gap: 32px;
 }
 
 .value:nth-of-type(1) {
@@ -1479,6 +1481,67 @@ MOBILE RESPONSIVENESS ↓
     flex-direction: column-reverse;
   }
   
+  /* CENTER QUALITY CONTENT ON MOBILE */
+  #quality .quality__description {
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  #quality .quality__description > .purple {
+    display: block;
+    text-align: center;
+  }
+
+  #quality .section__title {
+    width: 100%;
+    text-align: center;
+  }
+
+  #quality .quality__para {
+    max-width: 600px;
+    margin: 24px auto;
+    text-align: center;
+  }
+
+  #quality .quality__description .btn {
+    display: block;
+    margin: 32px auto 0;
+  }
+
+  /* 
+  
+  CENTER VALUES CONTENT ON MOBILE
+  
+  */
+
+#values .values__list {
+  width: 100%;
+  max-width: 420px;
+  margin: 32px auto;
+  flex-direction: column;
+  align-items: center;
+}
+
+#values .value {
+  width: 100%;
+  align-items: center;
+  text-align: center;
+  margin: 24px 0 0;
+}
+
+#values .value__title {
+  justify-content: center;
+  width: 100%;
+}
+
+#values .value__para {
+  text-align: center;
+  max-width: 360px;
+  margin: 16px auto 0;
+}
+  
   header .row > div:first-child {
     width: 100%;
     max-width: 100%;
@@ -1534,7 +1597,12 @@ MOBILE RESPONSIVENESS ↓
     padding-bottom: 48px;
   }
 
-  /* VALUES IMAGE */
+  /* 
+  
+  VALUES IMAGE 
+  
+  */
+
   #values .values__img {
     width: 100%;
     max-width: 420px;
@@ -1593,6 +1661,7 @@ MOBILE RESPONSIVENESS ↓
     flex-wrap: wrap;
     gap: 20px;
   }
+  
 
   #testimonials .testimonials__buttons {
     width: 100%;
@@ -1888,6 +1957,23 @@ MOBILE RESPONSIVENESS ↓
     justify-content: center;
     gap: 16px;
   }
+  
+/* PRICING SECTION - TABLET WIDTH ADJUSTMENT */
+@media (min-width: 641px) and (max-width: 768px) {
+  #pricing .ThreePlans__Header {
+    font-size: 46px !important;
+    line-height: 1.15;
+    white-space: nowrap;
+  }
+
+  #pricing .ThreePlans__PlanP {
+    width: 100%;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
+  }
+}
+
 
   .footer__divider {
     margin-bottom: 48px;
@@ -1913,5 +1999,67 @@ Navbar spacing adjustment
   .row {
     padding-top: 0;
     padding-bottom: 0;
+  }
+}
+
+
+/* TESTIMONIALS - MOBILE CENTER ALIGNMENT */
+@media (max-width: 768px) {
+
+  #testimonials .testimonials__description {
+    width: 100%;
+    max-width: 640px;
+    margin: 0 auto;
+    text-align: center;
+  }
+
+  #testimonials .testimonials__heading,
+  #testimonials .testimonials__title,
+  #testimonials .testimonials__para,
+  #testimonials .testimonials__review--title,
+  #testimonials .testimonials__review--para {
+    text-align: center;
+  }
+
+  #testimonials .testimonials__stars {
+    text-align: center;
+    margin-top: 32px;
+  }
+
+  #testimonials .testimonials__bottom {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 24px;
+    margin-top: 40px;
+  }
+
+  #testimonials .testimonials__customer {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    gap: 12px;
+  }
+
+  #testimonials .testimonials__customer--img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    object-fit: cover;
+  }
+
+  #testimonials .testimonials__customer--info {
+    text-align: center;
+  }
+
+  #testimonials .testimonials__buttons {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 16px;
+    margin: 0;
   }
 }
