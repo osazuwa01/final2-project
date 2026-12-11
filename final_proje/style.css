@@ -302,14 +302,14 @@ header .row > div:first-child {
 
 .header__title {
   width: 100%;
-  font-size: 36px;
+  font-size: 60px;
   font-weight: 700;
   line-height: 1.2;
 }
 
 .header__img--wrapper {
-  width: 52%;
-  flex: 0 0 52%;
+  width: 54%;
+  flex: 0 0 54%;
 }
 
 .header__para {
@@ -387,7 +387,7 @@ header .row > div:first-child {
 
 .header__img {
   width: 100%;
-  max-width: 768px;
+  max-width: 900px;
 }
 /* 
 
@@ -1633,7 +1633,19 @@ MOBILE RESPONSIVENESS ↓
   header .row  {
     padding-top: 0;
   }
-
+  header .row > .header__img--wrapper {
+    width: 100%;
+    max-width: 600px;
+    flex: 0 0 100%;
+    margin: 32px auto 0;
+  }
+  
+  .header__img {
+    display: block;
+    width: 100%;
+    max-width: 100%;
+    height: auto;
+  }
   .nav__row {
     width: 100%;
     max-width: 1280px;
@@ -1885,11 +1897,21 @@ MOBILE RESPONSIVENESS ↓
 /* 
 
 
-
 Navbar spacing adjustment
 
 
 */
 .nav__links .login {
   margin-left: 92px !important;
+}
+
+@media (min-width: 1025px) {
+  .container {
+    padding: 64px 0;
+  }
+
+  .row {
+    padding-top: 0;
+    padding-bottom: 0;
+  }
 }
