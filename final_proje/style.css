@@ -106,8 +106,12 @@ nav {
 }
 
 .nav__row {
+  width: 100%;
+  max-width: 1400px;
+  margin: 0 auto;
   display: flex;
   justify-content: space-between;
+  align-items: center;
 }
 
 .nav__logo {
@@ -117,37 +121,56 @@ nav {
   padding-bottom: 4px;
 }
 
+
 .nav__logo--img {
-  width: 40px;
-  height: 40px;
+  width: 46px;
+  height: 46px;
 }
 
 .nav__logo--title {
   font-weight: 900;
-  font-size: 24px;
-  margin-left: 12px;
+  font-size: 28px;
+  margin-left: 14px;
   padding-bottom: 2px;
   letter-spacing: 0.6px;
 }
 
-.nav__links {
-  display: flex;
-  align-items: center;
-  padding-bottom: 2px;
-}
-
 .nav__link {
-  font-size: 14px;
-  font-weight: 600px;
+  font-size: 16px;
+  font-weight: 600;
   padding-top: 4px;
   letter-spacing: 0.25px;
   position: relative;
   border-bottom: 2px solid transparent;
   transition: 360ms;
-  margin: 0px 24px;
+  margin: 0 18px;
 }
 
-.login {
+.nav__link--primary {
+  font-size: 16px;
+  font-weight: 600;
+  padding: 9px 28px;
+}
+
+
+.nav__links {
+  display: flex;
+  align-items: center;
+}
+
+.nav__link {
+  font-size: 17px;
+  font-weight: 600;
+  padding-top: 4px;
+  letter-spacing: 0.25px;
+  position: relative;
+  border-bottom: 2px solid transparent;
+  transition: 360ms;
+  margin: 0 24px;
+}
+
+.nav__link.login {
+  margin-left: 38px;
   margin-right: 48px;
 }
 
@@ -1562,12 +1585,12 @@ MOBILE RESPONSIVENESS ↓
     padding-bottom: 0;
 }
 .nav__row {
+  width: 100%;
+  max-width: 1280px;
+  margin: 0 auto;
   display: flex;
   justify-content: space-between;
   align-items: center;
-  width: 100%;
-  max-width: 1590px;
-  margin: 0 auto;
 }
 
 .row {
@@ -1807,4 +1830,9 @@ MOBILE RESPONSIVENESS ↓
 .footer__divider {
   margin-bottom: 48px;
 }
+}
+
+/* Navbar spacing adjustment */
+.nav__links .login {
+  margin-left: 64px !important;
 }
