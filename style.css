@@ -2063,3 +2063,72 @@ Navbar spacing adjustment
     margin: 0;
   }
 }
+
+/* START / CALL TO ACTION */
+#start {
+  padding: 0 32px;
+  margin-bottom: 96px;
+}
+
+#start .container {
+  padding: 96px 0;
+}
+
+#start .start__row {
+  width: calc(100% - 64px);
+  max-width: 1530px;
+  margin-left: auto;
+  margin-right: auto;
+  padding: 64px 80px;
+}
+#start .start__content {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 40px;
+}
+
+#start .start__title {
+  color: #fff;
+  font-size: 36px;
+  line-height: 1.5;
+  font-weight: 700;
+  max-width: 600px;
+}
+
+#start .start__buttons {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  flex-shrink: 0;
+}
+
+#start .start__row {
+  max-width: 1530px;
+}
+
+#start .start__row::before,
+#start .start__row::after {
+  content: "";
+  position: absolute;
+  width: 280px;
+  height: 280px;
+  border-radius: 50%;
+  background: rgba(0, 0, 0, 0.10);
+  pointer-events: none;
+}
+
+#start .start__row::before {
+  left: -60px;
+  bottom: -60px;
+}
+
+#start .start__row::after {
+  right: -40px;
+  top: -215px;
+}
+
+#start .start__content {
+  position: relative;
+  z-index: 1;
+}
