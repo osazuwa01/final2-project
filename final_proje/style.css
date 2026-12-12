@@ -1932,51 +1932,50 @@ MOBILE RESPONSIVENESS ↓
   }
 }
 
-  #start .start__button {
-    width: 100%;
-    max-width: 220px;
-  }
-  .footer__bottom {
-    display: flex;
-    flex-direction: column;
-    align-items: center;
-    gap: 24px;
-    text-align: center;
-  }
+#start .start__button {
+  width: 100%;
+  max-width: 220px;
+}
+.footer__bottom {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 24px;
+  text-align: center;
+}
 
-  .footer__logo {
-    justify-content: center;
+.footer__logo {
+  justify-content: center;
+  white-space: nowrap;
+  font-size: 24px;
+}
+
+.footer__copyright {
+  width: 100%;
+  text-align: center;
+  font-size: 16px;
+  line-height: 1.6;
+}
+
+.footer__socials {
+  justify-content: center;
+  gap: 16px;
+}
+
+/* PRICING SECTION - TABLET WIDTH ADJUSTMENT */
+@media (min-width: 641px) and (max-width: 768px) {
+  #pricing .ThreePlans__Header {
+    font-size: 46px !important;
+    line-height: 1.15;
     white-space: nowrap;
-    font-size: 24px;
   }
 
-  .footer__copyright {
+  #pricing .ThreePlans__PlanP {
     width: 100%;
-    text-align: center;
-    font-size: 16px;
-    line-height: 1.6;
+    max-width: 480px;
+    margin-left: auto;
+    margin-right: auto;
   }
-
-  .footer__socials {
-    justify-content: center;
-    gap: 16px;
-  }
-
-  /* PRICING SECTION - TABLET WIDTH ADJUSTMENT */
-  @media (min-width: 641px) and (max-width: 768px) {
-    #pricing .ThreePlans__Header {
-      font-size: 46px !important;
-      line-height: 1.15;
-      white-space: nowrap;
-    }
-
-    #pricing .ThreePlans__PlanP {
-      width: 100%;
-      max-width: 480px;
-      margin-left: auto;
-      margin-right: auto;
-    }
-  
 
   .footer__divider {
     margin-bottom: 48px;
@@ -2076,32 +2075,39 @@ Navbar spacing adjustment
   padding: 96px 0;
 }
 
-#start .start__row {
-  position: relative;
-  width: 100%;
-  max-width: 1530px;
-  margin: 0 auto;
-  padding: 80px;
-  background-color: #6415ff;
-  border-radius: 8px;
-  overflow: hidden;
-}
+@media (max-width: 800px) {
+  #start .start__row {
+    padding: 48px 24px;
+  }
 
-#start .start__content {
-  position: relative;
-  z-index: 1;
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 40px;
-}
+  #start .start__content {
+    flex-direction: column;
+    align-items: center;
+    gap: 32px;
+    text-align: center;
+  }
 
-#start .start__title {
-  color: #fff;
-  font-size: 36px;
-  line-height: 1.5;
-  font-weight: 700;
-  max-width: 600px;
+  #start .start__title {
+    font-size: 26px;
+    line-height: 1.5;
+    font-weight: 700;
+    width: 100%;
+    max-width: 600px;
+    margin: 0 auto;
+  }
+
+  #start .start__buttons {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+    width: 100%;
+  }
+
+  #start .start__button {
+    width: 164px;
+    min-width: 164px;
+    height: 58px;
+  }
 }
 
 #start .start__buttons {
@@ -2130,4 +2136,15 @@ Navbar spacing adjustment
 #start .start__row::after {
   right: -40px;
   top: -215px;
+}
+
+/* DESKTOP START BANNER WIDTH */
+@media (min-width: 1025px) {
+  #start .row.start__row {
+    width: 85%;
+    max-width: 1530px;
+    margin-left: auto;
+    margin-right: auto;
+    box-sizing: border-box;
+  }
 }
