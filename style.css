@@ -1480,7 +1480,7 @@ MOBILE RESPONSIVENESS ↓
   #values .row {
     flex-direction: column-reverse;
   }
-  
+
   /* CENTER QUALITY CONTENT ON MOBILE */
   #quality .quality__description {
     width: 100%;
@@ -1516,32 +1516,32 @@ MOBILE RESPONSIVENESS ↓
   
   */
 
-#values .values__list {
-  width: 100%;
-  max-width: 420px;
-  margin: 32px auto;
-  flex-direction: column;
-  align-items: center;
-}
+  #values .values__list {
+    width: 100%;
+    max-width: 420px;
+    margin: 32px auto;
+    flex-direction: column;
+    align-items: center;
+  }
 
-#values .value {
-  width: 100%;
-  align-items: center;
-  text-align: center;
-  margin: 24px 0 0;
-}
+  #values .value {
+    width: 100%;
+    align-items: center;
+    text-align: center;
+    margin: 24px 0 0;
+  }
 
-#values .value__title {
-  justify-content: center;
-  width: 100%;
-}
+  #values .value__title {
+    justify-content: center;
+    width: 100%;
+  }
 
-#values .value__para {
-  text-align: center;
-  max-width: 360px;
-  margin: 16px auto 0;
-}
-  
+  #values .value__para {
+    text-align: center;
+    max-width: 360px;
+    margin: 16px auto 0;
+  }
+
   header .row > div:first-child {
     width: 100%;
     max-width: 100%;
@@ -1661,7 +1661,6 @@ MOBILE RESPONSIVENESS ↓
     flex-wrap: wrap;
     gap: 20px;
   }
-  
 
   #testimonials .testimonials__buttons {
     width: 100%;
@@ -1699,7 +1698,7 @@ MOBILE RESPONSIVENESS ↓
   .container {
     padding: 0 0 80px;
   }
-  header .row  {
+  header .row {
     padding-top: 0;
   }
   header .row > .header__img--wrapper {
@@ -1708,7 +1707,7 @@ MOBILE RESPONSIVENESS ↓
     flex: 0 0 100%;
     margin: 32px auto 0;
   }
-  
+
   .header__img {
     display: block;
     width: 100%;
@@ -1957,23 +1956,22 @@ MOBILE RESPONSIVENESS ↓
     justify-content: center;
     gap: 16px;
   }
-  
-/* PRICING SECTION - TABLET WIDTH ADJUSTMENT */
-@media (min-width: 641px) and (max-width: 768px) {
-  #pricing .ThreePlans__Header {
-    font-size: 46px !important;
-    line-height: 1.15;
-    white-space: nowrap;
-  }
 
-  #pricing .ThreePlans__PlanP {
-    width: 100%;
-    max-width: 480px;
-    margin-left: auto;
-    margin-right: auto;
-  }
-}
+  /* PRICING SECTION - TABLET WIDTH ADJUSTMENT */
+  @media (min-width: 641px) and (max-width: 768px) {
+    #pricing .ThreePlans__Header {
+      font-size: 46px !important;
+      line-height: 1.15;
+      white-space: nowrap;
+    }
 
+    #pricing .ThreePlans__PlanP {
+      width: 100%;
+      max-width: 480px;
+      margin-left: auto;
+      margin-right: auto;
+    }
+  }
 
   .footer__divider {
     margin-bottom: 48px;
@@ -2005,7 +2003,6 @@ Navbar spacing adjustment
 
 /* TESTIMONIALS - MOBILE CENTER ALIGNMENT */
 @media (max-width: 768px) {
-
   #testimonials .testimonials__description {
     width: 100%;
     max-width: 640px;
@@ -2075,13 +2072,19 @@ Navbar spacing adjustment
 }
 
 #start .start__row {
-  width: calc(100% - 64px);
+  position: relative;
+  width: 100%;
   max-width: 1530px;
-  margin-left: auto;
-  margin-right: auto;
-  padding: 64px 80px;
+  margin: 0 auto;
+  padding: 80px;
+  background-color: #6415ff;
+  border-radius: 8px;
+  overflow: hidden;
 }
+
 #start .start__content {
+  position: relative;
+  z-index: 1;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -2103,10 +2106,6 @@ Navbar spacing adjustment
   flex-shrink: 0;
 }
 
-#start .start__row {
-  max-width: 1530px;
-}
-
 #start .start__row::before,
 #start .start__row::after {
   content: "";
@@ -2114,7 +2113,7 @@ Navbar spacing adjustment
   width: 280px;
   height: 280px;
   border-radius: 50%;
-  background: rgba(0, 0, 0, 0.10);
+  background: rgba(0, 0, 0, 0.1);
   pointer-events: none;
 }
 
@@ -2126,9 +2125,4 @@ Navbar spacing adjustment
 #start .start__row::after {
   right: -40px;
   top: -215px;
-}
-
-#start .start__content {
-  position: relative;
-  z-index: 1;
 }
