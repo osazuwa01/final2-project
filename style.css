@@ -2142,6 +2142,7 @@ Navbar spacing adjustment
 }
 
 /* DESKTOP START BANNER WIDTH */
+
 @media (min-width: 1025px) {
   #start .row.start__row {
     width: 85%;
@@ -2149,5 +2150,68 @@ Navbar spacing adjustment
     margin-left: auto;
     margin-right: auto;
     box-sizing: border-box;
+  }
+}
+
+@media (max-width: 800px) {
+  #start .start__title {
+    font-size: 24px;
+    line-height: 1.5;
+    max-width: 100%;
+    margin: 0 auto;
+  }
+
+  #start .start__buttons {
+    gap: 16px;
+  }
+
+  #start .start__button {
+    width: 164px;
+    min-width: 164px;
+    height: 58px;
+    padding: 0;
+    font-size: 16px;
+  }
+}
+@media (min-width: 1025px) {
+  #start .row.start__row {
+    width: 85%;
+    max-width: 1530px;
+    margin: 0 auto;
+    padding: 80px 9%;
+    box-sizing: border-box;
+  }
+
+  @media (min-width: 1025px) {
+    #start .row.start__row {
+      padding-top: 45px;
+      padding-bottom: 45px;
+    }
+  }
+
+  #start .start__content {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 40px;
+  }
+
+  #start .start__title {
+    flex: 1;
+    max-width: 620px;
+    font-size: 38px;
+    line-height: 1.45;
+  }
+
+  #start .start__buttons {
+    flex-shrink: 0;
+    gap: 40px;
+  }
+
+  #start .start__button {
+    width: 220px;
+    min-width: 220px;
+    height: 82px;
+    font-size: 18px;
   }
 }
