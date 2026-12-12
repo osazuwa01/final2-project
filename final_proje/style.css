@@ -1963,6 +1963,7 @@ MOBILE RESPONSIVENESS ↓
 }
 
 /* PRICING SECTION - TABLET WIDTH ADJUSTMENT */
+
 @media (min-width: 641px) and (max-width: 768px) {
   #pricing .ThreePlans__Header {
     font-size: 46px !important;
@@ -2006,6 +2007,7 @@ Navbar spacing adjustment
 }
 
 /* TESTIMONIALS - MOBILE CENTER ALIGNMENT */
+
 @media (max-width: 768px) {
   #testimonials .testimonials__description {
     width: 100%;
@@ -2066,6 +2068,7 @@ Navbar spacing adjustment
 }
 
 /* START / CALL TO ACTION */
+
 #start {
   padding: 0 32px;
   margin-bottom: 96px;
